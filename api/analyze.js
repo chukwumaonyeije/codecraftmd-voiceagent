@@ -57,7 +57,7 @@ export default async function handler(req, res) {
 
     // Call OpenAI API
     const completion = await openai.chat.completions.create({
-      model: process.env.OPENAI_MODEL || 'gpt-4o-mini',
+      model: process.env.OPENAI_MODEL || 'gpt-6-luna',
       messages: [
         { role: 'system', content: SYSTEM_PROMPT },
         { role: 'user', content: `Analyze this clinical case and provide CPT/ICD-10 codes:\n\n${text}` }
